@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="ShopFlow pipeline stages">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#07152e"/><stop offset="1" stop-color="#0d2d5e"/></linearGradient>
+    <style>
+      .t{font-family:'Segoe UI',Poppins,Arial,sans-serif}
+      .flow{stroke-dasharray:8 8;animation:d 1s linear infinite}
+      .dot{animation:mv 4s linear infinite}
+      .card{animation:up .8s ease-out both}.c2{animation-delay:.15s}.c3{animation-delay:.3s}.c4{animation-delay:.45s}.c5{animation-delay:.6s}
+      @keyframes d{to{stroke-dashoffset:-32}}
+      @keyframes mv{from{transform:translateX(0)}to{transform:translateX(960px)}}
+      @keyframes up{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+    </style>
+  </defs>
+  <rect width="1200" height="300" rx="22" fill="url(#bg)"/>
+  <text class="t" x="600" y="40" font-size="22" font-weight="800" fill="#fff" text-anchor="middle">ShopFlow DataOps — Pipeline</text>
+  <text class="t" x="600" y="64" font-size="13" fill="#8fb0e0" text-anchor="middle">Developed by Syed Muhammad Tayyab</text>
+  <path class="flow" d="M120 170 H1080" stroke="#ffc83d" stroke-opacity=".7" stroke-width="3"/>
+  <circle class="dot" cx="120" cy="170" r="7" fill="#ffc83d"/>
+  <g class="t" text-anchor="middle">
+    <g class="card"><rect x="40" y="96" width="180" height="148" rx="14" fill="#0b1f42" stroke="#38bdf8" stroke-width="2"/>
+      <text x="130" y="134" font-size="30">📄</text><text x="130" y="166" font-size="16" font-weight="800" fill="#fff">Extract</text>
+      <text x="130" y="192" font-size="12" fill="#bcd3f5">4 Olist CSV files</text><text x="130" y="212" font-size="12" fill="#bcd3f5">344K source rows</text></g>
+    <g class="card c2"><rect x="270" y="96" width="180" height="148" rx="14" fill="#0b1f42" stroke="#22c55e" stroke-width="2"/>
+      <text x="360" y="134" font-size="30">🐍</text><text x="360" y="166" font-size="16" font-weight="800" fill="#fff">Validate</text>
+      <text x="360" y="192" font-size="12" fill="#bcd3f5">Pandas rules</text><text x="360" y="212" font-size="12" fill="#bcd3f5">schema • nulls • dupes</text></g>
+    <g class="card c3"><rect x="500" y="96" width="180" height="148" rx="14" fill="#0b1f42" stroke="#ef4444" stroke-width="2"/>
+      <text x="590" y="134" font-size="30">🗄️</text><text x="590" y="166" font-size="16" font-weight="800" fill="#fff">Load (dbo)</text>
+      <text x="590" y="192" font-size="12" fill="#bcd3f5">pyodbc batches of 1,000</text><text x="590" y="212" font-size="12" fill="#bcd3f5">commit / rollback</text></g>
+    <g class="card c4"><rect x="730" y="96" width="180" height="148" rx="14" fill="#0b1f42" stroke="#a855f7" stroke-width="2"/>
+      <text x="820" y="134" font-size="30">⭐</text><text x="820" y="166" font-size="16" font-weight="800" fill="#fff">Model (dw)</text>
+      <text x="820" y="192" font-size="12" fill="#bcd3f5">4 dims + fact_sales</text><text x="820" y="212" font-size="12" fill="#bcd3f5">112,650 fact rows</text></g>
+    <g class="card c5"><rect x="960" y="96" width="200" height="148" rx="14" fill="#0b1f42" stroke="#ffc83d" stroke-width="2"/>
+      <text x="1060" y="134" font-size="30">📊</text><text x="1060" y="166" font-size="16" font-weight="800" fill="#fff">Analyze</text>
+      <text x="1060" y="192" font-size="12" fill="#bcd3f5">4 SQL views</text><text x="1060" y="212" font-size="12" fill="#bcd3f5">Power BI dashboard</text></g>
+  </g>
+</svg>
